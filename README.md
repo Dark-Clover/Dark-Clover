@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6D28D9,100:22D3EE&height=220&section=header&text=Usman%20Arshad&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:6D28D9,100:06B6D4&height=220&section=header&text=Usman%20Arshad&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 </p>
 
 <p align="center">
@@ -165,7 +165,7 @@ Wedding photography & film studio with lead capture.
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dark-Clover&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=22D3EE&text_color=c9d1d9&ring_color=6D28D9" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dark-Clover&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=22D3EE&text_color=c9d1d9&ring_color=6D28D9" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Clover&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Top languages"/>
 </p>
 
@@ -207,5 +207,5 @@ Wedding photography & film studio with lead capture.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6D28D9,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:7C3AED&height=120&section=footer" width="100%" alt="footer"/>
 </p>
