@@ -23,43 +23,41 @@
   <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Collabs-22C55E?style=flat-square&labelColor=0d1117" alt="open to work"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center">
+  <img src="./assets/impact.svg" width="100%" alt="38+ live client projects · 6 countries · 20+ technologies · 4+ years shipping"/>
+</p>
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="$ whoami — Usman Arshad, Full-Stack Engineer @ Triadic Marketing"/>
+</p>
+
 <table>
 <tr>
-<td width="58%" valign="top">
-
-```ts
-const usman = {
-  role:       "Full-Stack Engineer @ Triadic Marketing",
-  education:  "BS Information Technology — Bahria University",
-  based:      "Islamabad, Pakistan 🇵🇰",
-  shipped:    "38+ live client projects · 6 countries",
-  focus:      ["Next.js", "React", "TypeScript", "Supabase", "Stripe"],
-  exploring:  ["Deep Learning", "Computer Vision", "Cybersecurity"],
-  certified:  ["Vercel · Next.js", "Google · UI/UX", "Google · IT Support"],
-  funFact:    "Runs an Anime Society, builds startups at night 🌙",
-  motto:      "Code is my cardio.",
-};
-```
-
-</td>
-<td width="42%" valign="top">
+<td width="33%" valign="top">
 
 **🔭 Currently building**
-- 🦷 **DentalAI** — dental X-ray diagnostics with YOLO / R-CNN
-- 🚕 Cab booking platforms with Next.js + Mapbox + Stripe
-- 🌐 Full-stack apps for clients in the UK, US & UAE
+- 🦷 **DentalAI** — X-ray diagnostics with YOLO / R-CNN
+- 🚕 Booking platforms with Mapbox + Stripe
+- 🌐 Full-stack apps for UK, US & UAE clients
+
+</td>
+<td width="33%" valign="top">
 
 **🤝 Open to collaborate on**
 - AI / ML products & SaaS ideas
 - Next.js, React Native & Flutter apps
 - Security & automation tooling
 
-**💬 Ask me about** React, Next.js, Tailwind, Linux, C++, SQL, UI/UX… or anime 🎌
+</td>
+<td width="34%" valign="top">
+
+**🎮 Off the clock**
+- Running an **Anime Society** 🎌
+- Building startups at night 🌙
+- Gaming — *code is my cardio*
 
 </td>
 </tr>
@@ -180,6 +178,20 @@ Wedding photography & film studio with lead capture.
   </a>
 </p>
 
+<!-- ═══════════════════════════ JOURNEY ═══════════════════════════ -->
+## 🧭 Journey
+
+<p align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Experience: Full-Stack Engineer at Triadic Marketing (2025–now), Zindigi Prize × Bahria, H2H Courses, freelance ERP/CRM developer; BS IT at Bahria University"/>
+</p>
+
+<!-- ═══════════════════════════ MAP ═══════════════════════════ -->
+## 🌍 Clients Around the World
+
+<p align="center">
+  <img src="./assets/map.svg" width="100%" alt="Client map: shipping from Islamabad to the UAE, UK and USA"/>
+</p>
+
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> GitHub Analytics
 
@@ -199,7 +211,7 @@ Wedding photography & film studio with lead capture.
 ## 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Dark-Clover&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=Dark-Clover&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="trophies"/>
 </p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
@@ -211,11 +223,6 @@ Wedding photography & film studio with lead capture.
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/github-snake.svg" />
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/github-snake-dark.svg" />
   </picture>
-</p>
-
-<!-- ═══════════════════════════ QUOTE ═══════════════════════════ -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" alt="Dev quote"/>
 </p>
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
