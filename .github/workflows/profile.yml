@@ -1,0 +1,72 @@
+name: Build profile cards
+
+# Builds every image the README shows (stats, languages, 3D contributions, snake)
+# inside GitHub Actions and publishes them to the `output` branch.
+# Nothing depends on rate-limited public card servers.
+#
+# To count PRIVATE contributions (numbers only, never repo names), add a repo secret
+# named GH_STATS_TOKEN: a classic PAT with the `repo` and `read:user` scopes.
+# Without it, the cards fall back to public data.
+
+on:
+  schedule:
+    - cron: "0 */8 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      THEME: "hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=22D3EE&text_color=c9d1d9&ring_color=7C3AED"
+    steps:
+      - name: GitHub stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&card_width=460&${{ env.THEME }}
+          path: dist/stats.svg
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=360&${{ env.THEME }}
+          path: dist/top-langs.svg
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#161b22,#3b1f6e,#5b2fb0,#7c4ddb,#a78bfa
+
+      - name: Collect 3D images
+        run: cp profile-3d-contrib/*.svg dist/ && ls -la dist
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

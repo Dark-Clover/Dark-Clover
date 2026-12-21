@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:6D28D9,100:06B6D4&height=220&section=header&text=Usman%20Arshad&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+  <a href="https://v0-usman-arshad-portfolio.vercel.app/"><img src="./assets/header.svg" width="100%" alt="Usman Arshad — Full-Stack Developer"/></a>
 </p>
 
 <p align="center">
@@ -155,9 +155,28 @@ Wedding photography & film studio with lead capture.
 </tr>
 </table>
 
+<details>
+<summary><b>➕ More client work</b></summary>
+<br/>
+
+| Project | What it is | Region |
+|---|---|---|
+| [Cerebrix](https://www.cerebrix.tech/) | AI tech services company site | 🌍 |
+| [CladCreative](https://www.cladcreative.com/) | Video & design studio portfolio | 🌍 |
+| [Teskha](https://v0-teskha-marketing-website.vercel.app/) | VR/AR & digital marketing agency | 🌍 |
+| [Juve](https://www.juvepk.com/) | Aesthetic clinic & spa with WhatsApp booking | 🇵🇰 |
+| [The Big Hustler](https://thebighustler.vercel.app/) | Digital magazine | 🇦🇪 |
+| [Healing Mindz](https://www.healingmindzbydrsingh.com/) | Psychiatry & TMS clinic | 🇺🇸 |
+| [Savvy Petrochem](https://v0-savvy-petrochem-website.vercel.app/) | Petrochemical supplier site | 🌍 |
+| [Celestial Hub](https://v0-celestial-hub-landing-page.vercel.app/) | Travel & visa services landing page | 🌍 |
+| [Etisalat Home Internet](https://v0-etisalat-landing-page.vercel.app/) | Partner landing page | 🇦🇪 |
+| [Du Home Internet](https://v0-simple-landing-page-one-omega.vercel.app/) | Partner landing page | 🇦🇪 |
+
+</details>
+
 <p align="center">
   <a href="https://v0-usman-arshad-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/See_all_38+_projects_→-6D28D9?style=for-the-badge&labelColor=0d1117" alt="all projects"/>
+    <img src="https://img.shields.io/badge/See_All_38%2B_Projects-%E2%86%92-7C3AED?style=for-the-badge&labelColor=0d1117" alt="See all 38+ projects"/>
   </a>
 </p>
 
@@ -165,24 +184,22 @@ Wedding photography & film studio with lead capture.
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dark-Clover&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=22D3EE&text_color=c9d1d9&ring_color=6D28D9" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Clover&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Top languages"/>
+  <img height="180" src="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/stats.svg" alt="GitHub stats"/>
+  <img height="180" src="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/top-langs.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Dark-Clover&hide_border=true&background=0d1117&ring=6D28D9&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=A78BFA&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=Dark-Clover&hide_border=true&background=0d1117&ring=7C3AED&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=A78BFA&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dark-Clover&bg_color=0d1117&color=A78BFA&line=22D3EE&point=ffffff&area=true&area_color=6D28D9&hide_border=true&radius=8" alt="Contribution graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/profile-night-rainbow.svg" alt="3D contribution calendar"/>
 </p>
 
 ## 🏆 Trophies
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Dark-Clover&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
-  </a>
+  <img src="https://github-trophies.vercel.app/?username=Dark-Clover&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
 </p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
@@ -207,5 +224,5 @@ Wedding photography & film studio with lead capture.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:7C3AED&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 </p>
