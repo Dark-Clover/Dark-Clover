@@ -1,30 +1,211 @@
-#  About Me:
- I'm currently working on  <br>-  Full-stack web & mobile apps for international clients  <br>-  **AI-Powered Dental Diagnostic Assistant (FYP)** using YOLO / R-CNN  <br>-  A **Cab Booking System** with Next.js + Mapbox  <br>-  Client projects like **Reflections with Rubina** (mental health platform)  <br>-  Luxury perfume brand website **Savvy** using React & Next.js  <br><br>  I'm looking to collaborate on  <br>-  AI & Machine Learning projects  <br>-  SaaS products and startup ideas  <br>-  Next.js, React, and Flutter apps  <br>-  Cybersecurity & automation tools  <br><br> I'm looking for help with  <br>-  Improving AI model accuracy & deployment  <br>-  Scaling apps with Supabase / Firebase / Vercel  <br>-  Advanced Mapbox & real-time systems  <br>-  Optimizing performance in large web apps  <br><br> I'm currently learning  <br>-  Deep Learning & Computer Vision  <br>-  Cybersecurity concepts  <br>-  Advanced Next.js architecture  <br>-  Flutter for cross-platform apps  <br><br>💬 Ask me about  <br>-  React, Next.js, Tailwind  <br>-  Linux, C++, SQL Server  <br>-  Full-stack development  <br>-  UI/UX for modern web apps  <br>- 🎌 Anime, gaming, and tech startups  <br><br>  Fun fact  <br>I manage an **Anime Society**, build startups at night, debug by day, and somehow still make time for gaming  — code is my cardio.<br>
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6D28D9,100:22D3EE&height=220&section=header&text=Usman%20Arshad&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+</p>
 
+<p align="center">
+  <a href="https://v0-usman-arshad-portfolio.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=Building+fast%2C+beautiful+web+%26+mobile+apps+%E2%9A%A1;38%2B+live+client+projects+across+6+countries+%F0%9F%8C%8D;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Supabase+%E2%80%A2+Stripe;Training+AI+to+read+dental+X-rays+%F0%9F%A6%B7%F0%9F%A4%96;Code+is+my+cardio+%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/usmaniii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/usman-arshad-647235247) 
+<p align="center">
+  <a href="https://v0-usman-arshad-portfolio.vercel.app/"><img src="https://img.shields.io/badge/✦_Portfolio-Visit_Now-6D28D9?style=for-the-badge&labelColor=0d1117" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/usman-arshad-647235247"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
+  <a href="mailto:usman11arshad22@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://instagram.com/usmaniii"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"/></a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dark-Clover&label=Profile%20views&color=6D28D9&style=flat-square" alt="profile views"/>
+  <img src="https://img.shields.io/github/followers/Dark-Clover?label=Followers&style=flat-square&color=22D3EE&labelColor=0d1117" alt="followers"/>
+  <img src="https://img.shields.io/badge/📍_Islamabad,_PK-0d1117?style=flat-square" alt="location"/>
+  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Collabs-22C55E?style=flat-square&labelColor=0d1117" alt="open to work"/>
+</p>
 
-## 📊 GitHub Stats
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dark-Clover&show_icons=true&theme=tokyonight)
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Clover&layout=compact&theme=tokyonight)
+<table>
+<tr>
+<td width="58%" valign="top">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Dark-Clover&theme=tokyonight)
+```ts
+const usman = {
+  role:       "Full-Stack Engineer @ Triadic Marketing",
+  education:  "BS Information Technology — Bahria University",
+  based:      "Islamabad, Pakistan 🇵🇰",
+  shipped:    "38+ live client projects · 6 countries",
+  focus:      ["Next.js", "React", "TypeScript", "Supabase", "Stripe"],
+  exploring:  ["Deep Learning", "Computer Vision", "Cybersecurity"],
+  certified:  ["Vercel · Next.js", "Google · UI/UX", "Google · IT Support"],
+  funFact:    "Runs an Anime Society, builds startups at night 🌙",
+  motto:      "Code is my cardio.",
+};
+```
 
-![](https://komarev.com/ghpvc/?username=Dark-Clover&color=blue)
+</td>
+<td width="42%" valign="top">
 
-## 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/Dark-Clover=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+**🔭 Currently building**
+- 🦷 **DentalAI** — dental X-ray diagnostics with YOLO / R-CNN
+- 🚕 Cab booking platforms with Next.js + Mapbox + Stripe
+- 🌐 Full-stack apps for clients in the UK, US & UAE
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**🤝 Open to collaborate on**
+- AI / ML products & SaaS ideas
+- Next.js, React Native & Flutter apps
+- Security & automation tooling
 
----
-[![](https://visitcount.itsvg.in/api?id=Dark-Clover&icon=0&color=0)](https://visitcount.itsvg.in)
+**💬 Ask me about** React, Next.js, Tailwind, Linux, C++, SQL, UI/UX… or anime 🎌
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> Tech Arsenal
+
+<p align="center"><b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,java,html,css&theme=dark" alt="languages"/>
+</p>
+
+<p align="center"><b>Frontend & Mobile</b><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs,vite,styledcomponents,flutter,dart&theme=dark" alt="frontend"/>
+</p>
+
+<p align="center"><b>Backend, Data & Payments</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,supabase,firebase,postgres,mysql,prisma&theme=dark" alt="backend"/>
+</p>
+
+<p align="center"><b>AI / ML</b><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,anaconda&theme=dark" alt="ai"/>
+</p>
+
+<p align="center"><b>DevOps & Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=vercel,docker,gcp,githubactions,git,linux,powershell,figma,unity,unreal&theme=dark" alt="tools"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="framer"/>
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="gsap"/>
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="stripe"/>
+  <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="mapbox"/>
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="radix"/>
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="react query"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="zod"/>
+  <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white" alt="resend"/>
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="shopify"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="sql server"/>
+</p>
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="28"> Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚕 [The Airports Transfer](https://www.theairportstransfer.co.uk/)
+UK cab booking system with live fare estimator & Stripe checkout.
+<br/>`Next.js` `Stripe` `Mapbox`
+
+</td>
+<td width="50%" valign="top">
+
+### 🦷 [DentalAI](https://v0-ai-dental-diagnostic-website.vercel.app/)
+AI-powered dental diagnostic assistant — my final year project.
+<br/>`YOLO` `R-CNN` `Python` `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💆 [Spaholics UAE](https://www.spaholicsuae.com/)
+At-home spa booking in Dubai with subscriptions & payments.
+<br/>`Next.js` `Stripe` `Webhooks`
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [MyDoctor Online](https://www.mydoctoronline.ae/)
+Telehealth platform for online gynecology consultations (UAE).
+<br/>`React` `Firebase` `Zoom`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [Triadic Marketing](https://triadicmarketing.com/)
+Immersive agency site with 3D scenes and scroll animation.
+<br/>`Next.js` `GSAP` `Three.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 [Shahana Films](https://www.shahanafilms.com/)
+Wedding photography & film studio with lead capture.
+<br/>`Next.js` `Supabase` `Tailwind`
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://v0-usman-arshad-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/See_all_38+_projects_→-6D28D9?style=for-the-badge&labelColor=0d1117" alt="all projects"/>
+  </a>
+</p>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dark-Clover&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=22D3EE&text_color=c9d1d9&ring_color=6D28D9" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Clover&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Dark-Clover&hide_border=true&background=0d1117&ring=6D28D9&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=A78BFA&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dark-Clover&bg_color=0d1117&color=A78BFA&line=22D3EE&point=ffffff&area=true&area_color=6D28D9&hide_border=true&radius=8" alt="Contribution graph"/>
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Dark-Clover&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
+  </a>
+</p>
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+## 🐍 Eating My Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/github-snake.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Dark-Clover/Dark-Clover/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<!-- ═══════════════════════════ QUOTE ═══════════════════════════ -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" alt="Dev quote"/>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <a href="https://v0-usman-arshad-portfolio.vercel.app/"><b>✦ Let's build something remarkable together ✦</b></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6D28D9,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+</p>
